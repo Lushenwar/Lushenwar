@@ -1,5 +1,7 @@
 ## ryan qi
 
+<img src="https://komarev.com/ghpvc/?username=Lushenwar&label=profile%20views&color=0e7490&style=flat-square" alt="profile views" />
+
 software engineer and data science student at the university of waterloo. into infra, ml and backend systems.
 
 [ryanqi.dev](https://ryanqi.dev) · [linkedin](https://www.linkedin.com/in/ryan-qi/) · [email](mailto:r28qi@uwaterloo.ca) · [resume](https://ryanqi.dev/resume.pdf)
