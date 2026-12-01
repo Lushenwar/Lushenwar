@@ -4,13 +4,7 @@ software engineer and data science student at the university of waterloo. into i
 
 [ryanqi.dev](https://ryanqi.dev) · [linkedin](https://www.linkedin.com/in/ryan-qi/) · [email](mailto:r28qi@uwaterloo.ca) · [resume](https://ryanqi.dev/resume.pdf)
 
-### building now
-
-an llm inference server from scratch: continuous batching and a paged kv cache in pytorch, benchmarked against vllm.
-
-🟩🟨⬜⬜⬜⬜ ⬜⬜⬜⬜ &nbsp;**phase 1 of 10**
-
-<sub>✅ model from scratch, matches hugging face token for token<br>🟨 naive batching baseline + load tester built, gpu benchmark left<br>⬜ next: the paged kv cache</sub>
+> 🟢 **building now:** an llm inference server from scratch. continuous batching and a paged kv cache in pytorch, benchmarked against vllm. the model forward and the naive baseline are done; the kv block pool is next.
 
 ### work
 
