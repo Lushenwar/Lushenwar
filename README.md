@@ -19,8 +19,14 @@ software engineer and data science student at the university of waterloo. into i
 
 ### projects
 
+**[inference-server](https://github.com/Lushenwar/inference-server)** · an llm inference server written from scratch, with a paged kv cache, continuous batching and a triton attention kernel. it more than doubles hugging face's throughput on the same gpu.
+<br><sub>`pytorch` `triton` `cuda`</sub>
+
 **[sentinel](https://github.com/Lushenwar/Sentinel)** · when prod breaks at 3am, it names the commit that did it in 13 seconds and writes the postmortem for you.
 <br><sub>`fastapi` `rag` `next.js`</sub>
+
+**[badminton-shot-prediction](https://github.com/Lushenwar/badminton-shot-prediction)** · watches a pro badminton rally and predicts the next shot: what it is, how deep it lands and which side it goes to, learning each player's habits.
+<br><sub>`pytorch` `transformers` `jupyter`</sub>
 
 **[ferryman](https://github.com/Lushenwar/Ferryman)** · moves a live postgres database to a new server without a second of downtime, and undoes itself if anything goes wrong.
 <br><sub>`go` `logical replication` `docker`</sub>
