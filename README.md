@@ -4,6 +4,8 @@
 
 software engineer and data science student at the university of waterloo. into infra, ml and backend systems.
 
+software developer intern @ RBC capital markets
+
 [ryanqi.dev](https://ryanqi.dev) · [linkedin](https://www.linkedin.com/in/ryan-qi/) · [email](mailto:r28qi@uwaterloo.ca) · [resume](https://ryanqi.dev/resume.pdf)
 
 > 🟢 **building now:** an llm inference server from scratch. continuous batching and a paged kv cache in pytorch, benchmarked against vllm. the model forward and the naive baseline are done; the kv block pool is next.
