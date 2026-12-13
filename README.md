@@ -4,7 +4,7 @@
 
 software engineer and data science student at the university of waterloo. into infra, ml and backend systems.
 
-software developer intern @ RBC capital markets
+software developer intern @ rbc capital markets
 
 [ryanqi.dev](https://ryanqi.dev) · [linkedin](https://www.linkedin.com/in/ryan-qi/) · [email](mailto:r28qi@uwaterloo.ca) · [resume](https://ryanqi.dev/resume.pdf)
 
