@@ -15,6 +15,12 @@ software engineer and data science student at the university of waterloo. into i
 | research lead @ **upnxxt** | 2026 |
 | flight software @ **waterloo aerial robotics group** | 2025 |
 
+### open source
+
+**[SlateDB](https://github.com/slatedb/slatedb/pull/2445)** · I fixed a panic when the write-ahead log iterator is used again after a failed read. (open)
+
+**[inference-perf](https://github.com/kubernetes-sigs/inference-perf/pull/1347)** · I made requests that time out mid-response show up as timeouts instead of a blank error. (open)
+
 ### projects
 
 **[secondwind](https://github.com/Lushenwar/secondwind)** · an llm server that survives `kill -9`. if a worker dies mid-reply, another picks up all 16 chats in 375 ms, with no token lost or sent twice.
@@ -28,14 +34,6 @@ software engineer and data science student at the university of waterloo. into i
 
 **[ferryman](https://github.com/Lushenwar/Ferryman)** · moves a live postgres database to a new server without a second of downtime, and undoes itself if anything goes wrong.
 <br><sub>`go` `logical replication` `docker`</sub>
-
-### open source
-
-**[slatedb](https://github.com/slatedb/slatedb/pull/2445)** · <img src="https://img.shields.io/github/pulls/detail/state/slatedb/slatedb/2445?style=flat-square&label=" alt="pull request status" /> · fixes a panic when the write-ahead log iterator is used again after a failed read. it now returns the original error.
-<br><sub>`rust` `async` `storage engine`</sub>
-
-**[kubernetes-sigs/inference-perf](https://github.com/kubernetes-sigs/inference-perf/pull/1347)** · <img src="https://img.shields.io/github/pulls/detail/state/kubernetes-sigs/inference-perf/1347?style=flat-square&label=" alt="pull request status" /> · makes requests that time out mid-response show up as timeouts in llm benchmark reports, instead of a blank error.
-<br><sub>`python` `asyncio` `opentelemetry`</sub>
 
 <br>
 
