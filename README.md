@@ -23,6 +23,8 @@ software engineer and data science student at the university of waterloo. into i
 
 **[inference-perf #1347](https://github.com/kubernetes-sigs/inference-perf/pull/1347)** · I made requests that time out mid-response show up as timeouts instead of a blank error. (open)
 
+**[Lance #14539](https://github.com/lance-format/lance/pull/14539)** · I sped up half-precision vector search math on ARM CPUs, up to 5.4x on large batches. (open)
+
 ### projects
 
 **[secondwind](https://github.com/Lushenwar/secondwind)** · an llm server that survives `kill -9`. if a worker dies mid-reply, another picks up all 16 chats in 375 ms, with no token lost or sent twice.
