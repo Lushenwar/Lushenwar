@@ -17,9 +17,9 @@ software engineer and data science student at the university of waterloo. into i
 
 ### open source
 
-**[SlateDB](https://github.com/slatedb/slatedb/pull/2445)** · I fixed a panic when the write-ahead log iterator is used again after a failed read. (merged)
+**[SlateDB #2445](https://github.com/slatedb/slatedb/pull/2445)** · I fixed a panic when the write-ahead log iterator is used again after a failed read. (merged)
 
-**[inference-perf](https://github.com/kubernetes-sigs/inference-perf/pull/1347)** · I made requests that time out mid-response show up as timeouts instead of a blank error. (open)
+**[inference-perf #1347](https://github.com/kubernetes-sigs/inference-perf/pull/1347)** · I made requests that time out mid-response show up as timeouts instead of a blank error. (open)
 
 ### projects
 
